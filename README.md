@@ -1,1 +1,1 @@
-# Problem_Solving
+Solutions and techniques with explanation for problems with pattern.
